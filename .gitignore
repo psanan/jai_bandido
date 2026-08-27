@@ -1,0 +1,7 @@
+/runme
+/bug
+jai/
+*.dSYM
+.DS_Store
+.build
+losses.txt

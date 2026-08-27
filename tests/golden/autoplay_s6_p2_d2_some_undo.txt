@@ -1,0 +1,294 @@
+Evaluated 50 moves in <TIME> seconds (scored 281509 total games)
+Autoplay: Chose move [38/49] (score est.: 6.74884): H at (0, 1) facing RIGHT
+Evaluated 24 moves in <TIME> seconds (scored 112496 total games)
+Autoplay: Chose move [17/23] (score est.: 4.920362): CURVED_AXE_L at (1, -1) facing DOWN
+Evaluated 27 moves in <TIME> seconds (scored 120185 total games)
+Autoplay: Chose move [20/26] (score est.: 4.693623): HIGH_FIVE_L at (1, 2) facing LEFT
+Evaluated 20 moves in <TIME> seconds (scored 91651 total games)
+Autoplay: Chose move [2/19] (score est.: 5.007715): CORNER_L at (0, -1) facing DOWN
+Evaluated 28 moves in <TIME> seconds (scored 143030 total games)
+Autoplay: Chose move [12/27] (score est.: 4.508938): J_L at (2, 1) facing DOWN
+Evaluated 18 moves in <TIME> seconds (scored 69126 total games)
+Autoplay: Chose move [12/17] (score est.: 4.778663): CORNER_L at (2, 2) facing UP
+Evaluated 18 moves in <TIME> seconds (scored 77467 total games)
+Autoplay: Chose move [5/17] (score est.: 5.613129): HIGH_FIVE_L at (-1, 3) facing RIGHT
+Evaluated 26 moves in <TIME> seconds (scored 117884 total games)
+Autoplay: Chose move [10/25] (score est.: 4.570062): S at (-1, 0) facing UP
+Evaluated 28 moves in <TIME> seconds (scored 117593 total games)
+Autoplay: Chose move [19/27] (score est.: 5.47227): CURVED_CROSS_L at (-1, 4) facing UP
+Evaluated 30 moves in <TIME> seconds (scored 138345 total games)
+Autoplay: Chose move [21/29] (score est.: 5.241612): CURVED_CROSS_L at (-2, 4) facing LEFT
+Evaluated 15 moves in <TIME> seconds (scored 48349 total games)
+Autoplay: Chose move [13/14] (score est.: 6.363386): F_L at (2, -3) facing UP
+Evaluated 22 moves in <TIME> seconds (scored 94144 total games)
+Autoplay: Chose move [19/21] (score est.: 6.051741): MERGE_R at (1, -3) facing DOWN
+Evaluated 23 moves in <TIME> seconds (scored 83891 total games)
+Autoplay: Chose move [11/22] (score est.: 6.469782): HENGE at (-3, 3) facing RIGHT
+Evaluated 27 moves in <TIME> seconds (scored 143020 total games)
+Autoplay: Chose move [23/26] (score est.: 5.992824): MERGE_L at (-2, 1) facing UP
+Evaluated 17 moves in <TIME> seconds (scored 69872 total games)
+Autoplay: Chose move [16/16] (score est.: 6.884942): F_R at (2, -4) facing DOWN
+Evaluated 35 moves in <TIME> seconds (scored 213688 total games)
+Autoplay: Chose move [23/34] (score est.: 5.247942): CALTROP at (-4, 3) facing UP
+Evaluated 21 moves in <TIME> seconds (scored 105881 total games)
+Autoplay: Chose move [11/20] (score est.: 6.766894): CURVED_AXE_L at (-5, 3) facing UP
+Evaluated 39 moves in <TIME> seconds (scored 265506 total games)
+Autoplay: Chose move [38/38] (score est.: 5.904192): OPEN_T at (1, -5) facing LEFT
+Evaluated 27 moves in <TIME> seconds (scored 134479 total games)
+Autoplay: Chose move [23/26] (score est.: 6.011095): HENGE at (0, -7) facing UP
+Evaluated 41 moves in <TIME> seconds (scored 288055 total games)
+Autoplay: Chose move [26/40] (score est.: 6.273155): AXE_R at (-4, 2) facing RIGHT
+Evaluated 20 moves in <TIME> seconds (scored 95688 total games)
+Autoplay: Chose move [6/19] (score est.: 5.668618): I at (-4, 1) facing RIGHT
+Evaluated 40 moves in <TIME> seconds (scored 296260 total games)
+Autoplay: Chose move [28/39] (score est.: 6.205858): OFFSET_L at (-1, -8) facing UP
+Evaluated 27 moves in <TIME> seconds (scored 123894 total games)
+Autoplay: Chose move [23/26] (score est.: 5.771232): HIGH_FIVE_R at (-1, -9) facing LEFT
+Evaluated 15 moves in <TIME> seconds (scored 73217 total games)
+Autoplay: Chose move [13/14] (score est.: 5.811303): Z at (0, -8) facing RIGHT
+Evaluated 22 moves in <TIME> seconds (scored 107159 total games)
+Autoplay: Chose move [18/21] (score est.: 5.330986): OPEN_T at (0, -10) facing UP
+Evaluated 22 moves in <TIME> seconds (scored 108077 total games)
+Autoplay: Chose move [18/21] (score est.: 5.057434): Z at (-2, -10) facing RIGHT
+Evaluated 20 moves in <TIME> seconds (scored 67318 total games)
+Autoplay: Chose move [16/19] (score est.: 5.251286): CORNER_R at (0, -11) facing DOWN
+Evaluated 6 moves in <TIME> seconds (scored 15371 total games)
+Autoplay: Chose move [0/5] (score est.: 5.136663): J_R at (-6, 4) facing LEFT
+Evaluated 8 moves in <TIME> seconds (scored 11680 total games)
+Autoplay: Chose move [2/7] (score est.: 5.166568): I at (-7, 2) facing UP
+Evaluated 5 moves in <TIME> seconds (scored 12418 total games)
+Autoplay: Chose move [3/4] (score est.: 5.308011): CLOSED_T at (-7, 1) facing LEFT
+Evaluated 8 moves in <TIME> seconds (scored 24412 total games)
+Autoplay: Chose move [4/7] (score est.: 4.878231): H at (-7, 0) facing RIGHT
+Evaluated 19 moves in <TIME> seconds (scored 50052 total games)
+Autoplay: Chose move [8/18] (score est.: 4.990927): AXE_R at (-6, -1) facing RIGHT
+Evaluated 5 moves in <TIME> seconds (scored 5828 total games)
+Autoplay: Chose move [3/4] (score est.: 4.33291): S at (-4, -2) facing UP
+Evaluated 7 moves in <TIME> seconds (scored 6561 total games)
+Autoplay: Chose move [5/6] (score est.: 5.110936): CLOSED_T at (-3, -2) facing UP
+Evaluated 5 moves in <TIME> seconds (scored 7917 total games)
+Autoplay: Chose move [4/4] (score est.: 5.087178): END_SIDE_R at (-2, -3) facing UP
+Evaluated 11 moves in <TIME> seconds (scored 24654 total games)
+Autoplay: Chose move [9/10] (score est.: 5.139274): CORNER_L at (0, 4) facing UP
+Evaluated 3 moves in <TIME> seconds (scored 5531 total games)
+Autoplay: Chose move [2/2] (score est.: 8.758886): MERGE_L at (-5, 1) facing DOWN
+Evaluated 6 moves in <TIME> seconds (scored 13446 total games)
+Autoplay: Chose move [0/5] (score est.: 7.764865): END_STRAIGHT at (-4, 0) facing RIGHT
+Evaluated 13 moves in <TIME> seconds (scored 37659 total games)
+Autoplay: Chose move [8/12] (score est.: 7.440319): CROSS at (-1, -6) facing UP
+Evaluated 12 moves in <TIME> seconds (scored 35796 total games)
+Autoplay: Chose move [10/11] (score est.: 6.699396): F_L at (0, -4) facing LEFT
+Evaluated 10 moves in <TIME> seconds (scored 17885 total games)
+Autoplay: Chose move [3/9] (score est.: 6.638819): CURVED_AXE_R at (-2, -8) facing LEFT
+Evaluated 15 moves in <TIME> seconds (scored 34430 total games)
+Autoplay: Chose move [14/14] (score est.: 7.05254): CORNER_R at (1, -9) facing DOWN
+Evaluated 13 moves in <TIME> seconds (scored 27716 total games)
+Autoplay: Chose move [10/12] (score est.: 6.775434): AXE_L at (-2, -6) facing LEFT
+Evaluated 13 moves in <TIME> seconds (scored 14033 total games)
+Autoplay: Chose move [3/12] (score est.: 6.7343): CURVED_CROSS_R at (-7, -1) facing DOWN
+Evaluated 5 moves in <TIME> seconds (scored 6552 total games)
+Autoplay: Chose move [1/4] (score est.: 6.556997): END_STRAIGHT at (-8, -1) facing LEFT
+Evaluated 8 moves in <TIME> seconds (scored 5840 total games)
+Autoplay: Chose move [6/7] (score est.: 6.360012): J_R at (-4, -6) facing LEFT
+Evaluated 4 moves in <TIME> seconds (scored 5889 total games)
+Autoplay: Chose move [2/3] (score est.: 7.338228): END_SIDE_L at (-8, -2) facing DOWN
+Evaluated 12 moves in <TIME> seconds (scored 8265 total games)
+Autoplay: Chose move [6/11] (score est.: 5.750436): CALTROP at (-3, -7) facing RIGHT
+Evaluated 3 moves in <TIME> seconds (scored 3630 total games)
+Autoplay: Chose move [1/2] (score est.: 7.054657): END_SIDE_L at (-4, -7) facing DOWN
+Evaluated 5 moves in <TIME> seconds (scored 6215 total games)
+Autoplay: Chose move [2/4] (score est.: 6.127327): OFFSET_R at (-2, 5) facing UP
+Evaluated 10 moves in <TIME> seconds (scored 12908 total games)
+Autoplay: Chose move [8/9] (score est.: 6.609347): U at (-2, 7) facing LEFT
+Evaluated 2 moves in <TIME> seconds (scored 3080 total games)
+Autoplay: Chose move [0/1] (score est.: 6.818106): J_L at (-5, -7) facing DOWN
+Evaluated 7 moves in <TIME> seconds (scored 12016 total games)
+Autoplay: Chose move [4/6] (score est.: 7.224714): HIGH_FIVE_R at (-6, -7) facing DOWN
+Evaluated 14 moves in <TIME> seconds (scored 41649 total games)
+Autoplay: Chose move [10/13] (score est.: 7.559511): AXE_L at (-6, -6) facing UP
+Evaluated 19 moves in <TIME> seconds (scored 47135 total games)
+Autoplay: Chose move [10/18] (score est.: 7.162327): CURVED_AXE_R at (-7, -7) facing LEFT
+Evaluated 13 moves in <TIME> seconds (scored 36584 total games)
+Autoplay: Chose move [11/12] (score est.: 7.581925): U at (-6, -4) facing LEFT
+Evaluated 11 moves in <TIME> seconds (scored 28107 total games)
+Autoplay: Chose move [9/10] (score est.: 8.013474): CROSS at (-1, -11) facing DOWN
+Evaluated 20 moves in <TIME> seconds (scored 72287 total games)
+Autoplay: Chose move [17/19] (score est.: 8.17862): CALTROP at (-1, -13) facing RIGHT
+Evaluated 17 moves in <TIME> seconds (scored 56322 total games)
+Autoplay: Chose move [13/16] (score est.: 7.672342): F_R at (-2, -14) facing UP
+Evaluated 22 moves in <TIME> seconds (scored 75995 total games)
+Autoplay: Chose move [10/21] (score est.: 8.134151): OFFSET_R at (-8, -5) facing RIGHT
+Evaluated 14 moves in <TIME> seconds (scored 38556 total games)
+Autoplay: Chose move [10/13] (score est.: 7.497894): CORNER_R at (-3, 6) facing LEFT
+Evaluated 24 moves in <TIME> seconds (scored 92507 total games)
+Autoplay: Chose move [14/23] (score est.: 6.601275): OFFSET_L at (-7, -9) facing UP
+Evaluated 22 moves in <TIME> seconds (scored 59025 total games)
+Autoplay: Chose move [6/21] (score est.: 5.499002): END_SIDE_R at (-8, -10) facing RIGHT
+Evaluated 22 moves in <TIME> seconds (scored 46100 total games)
+Autoplay: Chose move [21/21] (score est.: 5.604363): CURVED_CROSS_R at (-1, -14) facing DOWN
+Evaluated 12 moves in <TIME> seconds (scored 13825 total games)
+Autoplay: Chose move [6/11] (score est.: 5.644869): END_SIDE_R at (0, -15) facing UP
+Evaluated 8 moves in <TIME> seconds (scored 4575 total games)
+Autoplay: Chose move [4/7] (score est.: 5.816511): CLOSED_T at (-8, -9) facing UP
+Evaluated 9 moves in <TIME> seconds (scored 2400 total games)
+Autoplay: Chose move [8/8] (score est.: 10000): MERGE_R at (-2, -12) facing UP
+Evaluated 3 moves in <TIME> seconds (scored 525 total games)
+Autoplay: Chose move [2/2] (score est.: 10000): END_SIDE_L at (-3, -12) facing DOWN
+Evaluated 3 moves in <TIME> seconds (scored 75 total games)
+Autoplay: Chose move [2/2] (score est.: 10000): END_STRAIGHT at (-3, -11) facing LEFT
+
+Game 1: LOSS (Deck empty and no players have cards left).
+
+Recorded loss to losses.txt: LOSS_NO_CARDS (<TIMESTAMP>)
+
+=========================================================
+AUTOPLAY STATS:
+Games Played: 1 of 3
+Games Won:    0 (0.0%)
+Win 99% CI:   [0.0%, 86.9%] (Wilson score interval)
+Time elapsed: <TIME>
+Params:
+seed=42 num_players=2 start_card=START_6 depth=2 branches=6 realizations=25 rerealization_mode=RANDOMIZE_SOME_CARDS w_merge_opportunities=0.214481 w_corner_openings=0.02623 w_finisher_cards=0.389665 w_two_exit_cards=0.22042 w_exits_in_hand=0.134246 w_u_shaped_holes=0.31274 loss_score=10000
+=========================================================
+
+Evaluated 18 moves in <TIME> seconds (scored 45243 total games)
+Autoplay: Chose move [11/17] (score est.: 2.445613): U at (0, -1) facing RIGHT
+Evaluated 22 moves in <TIME> seconds (scored 49412 total games)
+Autoplay: Chose move [1/21] (score est.: 1.82813): END_SIDE_R at (2, -1) facing UP
+Evaluated 9 moves in <TIME> seconds (scored 13866 total games)
+Autoplay: Chose move [2/8] (score est.: 1.479183): END_SIDE_R at (-1, 1) facing DOWN
+Evaluated 8 moves in <TIME> seconds (scored 10559 total games)
+Autoplay: Chose move [0/7] (score est.: 1.640375): I at (0, 1) facing UP
+Evaluated 6 moves in <TIME> seconds (scored 8071 total games)
+Autoplay: Chose move [3/5] (score est.: 1.811168): CORNER_R at (0, 3) facing UP
+Evaluated 9 moves in <TIME> seconds (scored 6687 total games)
+Autoplay: Chose move [0/8] (score est.: 0): J_R at (1, 2) facing UP
+Autoplay: No moves available, drawing a new hand. (Consecutive pass 0/23)
+Evaluated 1 moves in <TIME> seconds (scored 25 total games)
+Autoplay: Chose move [0/0] (score est.: 0): CLOSED_T at (1, 1) facing RIGHT
+
+Game 2: WIN!
+
+
+=========================================================
+AUTOPLAY STATS:
+Games Played: 2 of 3
+Games Won:    1 (50.0%)
+Win 99% CI:   [6.2%, 93.8%] (Wilson score interval)
+Time elapsed: <TIME>
+Avg moves/win: 8.0
+Params:
+seed=42 num_players=2 start_card=START_6 depth=2 branches=6 realizations=25 rerealization_mode=RANDOMIZE_SOME_CARDS w_merge_opportunities=0.214481 w_corner_openings=0.02623 w_finisher_cards=0.389665 w_two_exit_cards=0.22042 w_exits_in_hand=0.134246 w_u_shaped_holes=0.31274 loss_score=10000
+=========================================================
+
+Evaluated 38 moves in <TIME> seconds (scored 197112 total games)
+Autoplay: Chose move [35/37] (score est.: 5.82326): MERGE_R at (2, 0) facing UP
+Evaluated 35 moves in <TIME> seconds (scored 206919 total games)
+Autoplay: Chose move [4/34] (score est.: 5.540986): AXE_L at (-1, -1) facing RIGHT
+Evaluated 21 moves in <TIME> seconds (scored 84183 total games)
+Autoplay: Chose move [7/20] (score est.: 3.92912): CORNER_L at (1, -1) facing RIGHT
+Evaluated 21 moves in <TIME> seconds (scored 90776 total games)
+Autoplay: Chose move [2/20] (score est.: 4.739764): END_SIDE_R at (3, 0) facing UP
+Evaluated 14 moves in <TIME> seconds (scored 40794 total games)
+Autoplay: Chose move [13/13] (score est.: 4.039072): CALTROP at (1, 1) facing UP
+Evaluated 12 moves in <TIME> seconds (scored 38501 total games)
+Autoplay: Chose move [4/11] (score est.: 3.977975): F_R at (-2, -1) facing LEFT
+Evaluated 12 moves in <TIME> seconds (scored 28198 total games)
+Autoplay: Chose move [9/11] (score est.: 3.653763): HENGE at (-2, 0) facing LEFT
+Evaluated 11 moves in <TIME> seconds (scored 15331 total games)
+Autoplay: Chose move [2/10] (score est.: 3.002264): CLOSED_T at (-1, 0) facing UP
+Evaluated 4 moves in <TIME> seconds (scored 3569 total games)
+Autoplay: Chose move [1/3] (score est.: 2.875998): I at (-5, 0) facing RIGHT
+Evaluated 8 moves in <TIME> seconds (scored 17734 total games)
+Autoplay: Chose move [2/7] (score est.: 3.226246): Z at (-6, -1) facing UP
+Evaluated 4 moves in <TIME> seconds (scored 4344 total games)
+Autoplay: Chose move [0/3] (score est.: 3.459243): END_SIDE_R at (-7, 0) facing DOWN
+Autoplay: No moves available, drawing a new hand. (Consecutive pass 0/23)
+Autoplay: No moves available, drawing a new hand. (Consecutive pass 1/23)
+Autoplay: No moves available, drawing a new hand. (Consecutive pass 2/23)
+Autoplay: No moves available, drawing a new hand. (Consecutive pass 3/23)
+Evaluated 1 moves in <TIME> seconds (scored 1816 total games)
+Autoplay: Chose move [0/0] (score est.: 3.548023): AXE_L at (0, 2) facing DOWN
+Evaluated 7 moves in <TIME> seconds (scored 17550 total games)
+Autoplay: Chose move [6/6] (score est.: 4.244095): HIGH_FIVE_R at (1, 3) facing LEFT
+Evaluated 22 moves in <TIME> seconds (scored 66589 total games)
+Autoplay: Chose move [3/21] (score est.: 2.196271): F_L at (1, 4) facing LEFT
+Evaluated 10 moves in <TIME> seconds (scored 21893 total games)
+Autoplay: Chose move [3/9] (score est.: 2.969264): CORNER_L at (2, 3) facing RIGHT
+Evaluated 1 moves in <TIME> seconds (scored 1398 total games)
+Autoplay: Chose move [0/0] (score est.: 2.557354): CURVED_CROSS_R at (2, 4) facing UP
+Evaluated 7 moves in <TIME> seconds (scored 14940 total games)
+Autoplay: Chose move [4/6] (score est.: 6.381178): CURVED_CROSS_L at (3, 5) facing RIGHT
+Evaluated 7 moves in <TIME> seconds (scored 16764 total games)
+Autoplay: Chose move [5/6] (score est.: 5.872885): OPEN_T at (4, 6) facing UP
+Evaluated 17 moves in <TIME> seconds (scored 67626 total games)
+Autoplay: Chose move [1/16] (score est.: 6.667236): J_L at (3, 6) facing UP
+Evaluated 9 moves in <TIME> seconds (scored 26761 total games)
+Autoplay: Chose move [2/8] (score est.: 8.460328): OPEN_T at (5, 6) facing UP
+Evaluated 12 moves in <TIME> seconds (scored 41986 total games)
+Autoplay: Chose move [1/11] (score est.: 9.498649): MERGE_R at (6, 5) facing LEFT
+Evaluated 22 moves in <TIME> seconds (scored 81170 total games)
+Autoplay: Chose move [6/21] (score est.: 7.64931): CROSS at (5, 4) facing DOWN
+Evaluated 17 moves in <TIME> seconds (scored 54786 total games)
+Autoplay: Chose move [12/16] (score est.: 8.066629): H at (5, 2) facing RIGHT
+Evaluated 21 moves in <TIME> seconds (scored 93390 total games)
+Autoplay: Chose move [17/20] (score est.: 7.770162): OFFSET_R at (6, 3) facing UP
+Evaluated 22 moves in <TIME> seconds (scored 88585 total games)
+Autoplay: Chose move [9/21] (score est.: 8.176414): CURVED_AXE_L at (7, 2) facing UP
+Evaluated 25 moves in <TIME> seconds (scored 108224 total games)
+Autoplay: Chose move [0/24] (score est.: 6.056245): J_R at (5, 1) facing DOWN
+Evaluated 25 moves in <TIME> seconds (scored 102938 total games)
+Autoplay: Chose move [1/24] (score est.: 7.912901): END_SIDE_L at (6, 7) facing UP
+Evaluated 20 moves in <TIME> seconds (scored 56706 total games)
+Autoplay: Chose move [6/19] (score est.: 5.474265): CURVED_AXE_R at (6, 1) facing DOWN
+Evaluated 11 moves in <TIME> seconds (scored 25603 total games)
+Autoplay: Chose move [5/10] (score est.: 5.28936): OFFSET_R at (7, 0) facing UP
+Evaluated 19 moves in <TIME> seconds (scored 42637 total games)
+Autoplay: Chose move [8/18] (score est.: 4.687719): CORNER_R at (8, 2) facing RIGHT
+Evaluated 14 moves in <TIME> seconds (scored 30475 total games)
+Autoplay: Chose move [4/13] (score est.: 3.77361): J_L at (8, 1) facing DOWN
+Evaluated 7 moves in <TIME> seconds (scored 6393 total games)
+Autoplay: Chose move [6/6] (score est.: 4.714304): CALTROP at (7, -1) facing LEFT
+Evaluated 10 moves in <TIME> seconds (scored 9362 total games)
+Autoplay: Chose move [6/9] (score est.: 3.983947): H at (7, -2) facing RIGHT
+Evaluated 7 moves in <TIME> seconds (scored 5585 total games)
+Autoplay: Chose move [6/6] (score est.: 3.757257): CORNER_R at (8, -1) facing RIGHT
+Evaluated 10 moves in <TIME> seconds (scored 22802 total games)
+Autoplay: Chose move [7/9] (score est.: 4.159644): HIGH_FIVE_R at (8, -3) facing DOWN
+Evaluated 11 moves in <TIME> seconds (scored 23997 total games)
+Autoplay: Chose move [8/10] (score est.: 5.274041): CURVED_CROSS_R at (9, -4) facing UP
+Evaluated 20 moves in <TIME> seconds (scored 34055 total games)
+Autoplay: Chose move [12/19] (score est.: 3.776914): F_L at (7, -3) facing DOWN
+Evaluated 5 moves in <TIME> seconds (scored 3533 total games)
+Autoplay: Chose move [4/4] (score est.: 4.400405): END_SIDE_R at (10, -5) facing UP
+Evaluated 4 moves in <TIME> seconds (scored 6534 total games)
+Autoplay: Chose move [2/3] (score est.: 4.517281): S at (8, -5) facing RIGHT
+Evaluated 9 moves in <TIME> seconds (scored 14336 total games)
+Autoplay: Chose move [2/8] (score est.: 1.493448): END_SIDE_L at (10, -3) facing UP
+Evaluated 6 moves in <TIME> seconds (scored 11579 total games)
+Autoplay: Chose move [2/5] (score est.: 3.891628): S at (7, -6) facing RIGHT
+Evaluated 10 moves in <TIME> seconds (scored 25547 total games)
+Autoplay: Chose move [2/9] (score est.: 0): AXE_R at (3, 4) facing RIGHT
+Evaluated 7 moves in <TIME> seconds (scored 16713 total games)
+Autoplay: Chose move [0/6] (score est.: 0): Z at (7, -7) facing RIGHT
+Evaluated 8 moves in <TIME> seconds (scored 20618 total games)
+Autoplay: Chose move [0/7] (score est.: 0): END_SIDE_L at (8, -8) facing RIGHT
+
+Game 3: WIN!
+
+
+=========================================================
+AUTOPLAY STATS:
+Games Played: 3 of 3
+Games Won:    2 (66.7%)
+Win 99% CI:   [14.4%, 96.0%] (Wilson score interval)
+Time elapsed: <TIME>
+Avg moves/win: 28.0
+Params:
+seed=42 num_players=2 start_card=START_6 depth=2 branches=6 realizations=25 rerealization_mode=RANDOMIZE_SOME_CARDS w_merge_opportunities=0.214481 w_corner_openings=0.02623 w_finisher_cards=0.389665 w_two_exit_cards=0.22042 w_exits_in_hand=0.134246 w_u_shaped_holes=0.31274 loss_score=10000
+=========================================================
+
+
+--- LOSSES.TXT ---
+# LOSS_NO_CARDS turns=69 deck=0 hands=0,0 <TIMESTAMP>
+seed=42 num_players=2 start_card=START_6 depth=2 branches=6 realizations=25 rerealization_mode=RANDOMIZE_SOME_CARDS w_merge_opportunities=0.214481 w_corner_openings=0.02623 w_finisher_cards=0.389665 w_two_exit_cards=0.22042 w_exits_in_hand=0.134246 w_u_shaped_holes=0.31274 loss_score=10000
