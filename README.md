@@ -264,11 +264,6 @@ that is for a future game.
 - Generally you should try and keep compact nests of "bad" cards near the
   beginning, to try and use them to cancel each other, giving you a
   concentration of "good" cards (2- and 1-exit cards), enough to win.
-- Beyond the obvious 1x1 void with an open exit mentioned in the rules, there
-  are other unwinnable situations where an open exit cannot possibly be closed.
-  This could be because it would require a card that doesn't exist (like a 5-
-  or 6-exit card to fill a 2-cell void) or that all compatible cards have
-  already been played.
 
 ## Future ideas
 
